@@ -1,4 +1,4 @@
-@core @core_search @search_meilisearch
+@search @search_meilisearch @core_search
 Feature: Moodle global search runs on Meilisearch
   In order to find course content fast
   As a user
