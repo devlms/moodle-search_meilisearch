@@ -16,6 +16,7 @@
 
 namespace search_meilisearch;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\search_meilisearch\engine::class)]
 /**
  * Tests for the Meilisearch filter built from Moodle's search filters. No server needed.
  *

@@ -22,6 +22,7 @@ global $CFG;
 require_once($CFG->dirroot . '/search/tests/fixtures/testable_core_search.php');
 require_once($CFG->dirroot . '/search/tests/fixtures/mock_search_area.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\search_meilisearch\engine::class)]
 /**
  * Tests against a real Meilisearch server.
  *
